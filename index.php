@@ -1513,7 +1513,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && str_starts_with((string)($_POST['ac
                 <h1>Estude. Pratique. Conquiste.</h1>
                 <p>Uma experiência completa de preparação para concursos, com trilhas, videoaulas, questões, simulados,
                     redações, livros e um mascote que evolui junto com você.</p>
-                <img class="octo l3 mascot-image" style="width:105px;height:105px;object-fit:contain;display:block;margin:25px auto" src="imagens/mascoteiniciaL.png" alt="Mascote Ócto" onerror="this.onerror=null;this.alt='Imagem do mascote não encontrada';">
+                <img class="octo l3 mascot-image" style="width:105px;height:105px;object-fit:contain;display:block;margin:25px auto" src="mascote-principal.png" alt="Mascote Ócto" onerror="this.onerror=null;this.alt='Imagem do mascote não encontrada';">
                 <p><b class="lime">Ócto</b> • seu companheiro de evolução.</p>
             </div>
             <div class="loginright">
