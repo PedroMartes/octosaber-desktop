@@ -1499,7 +1499,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && str_starts_with((string)($_POST['ac
             }
         }
 
-</style>
+.sidebar { display:flex; flex-direction:column; overflow:hidden; } .nav { flex:1 1 auto; min-height:0; align-content:start; overflow-y:auto; overflow-x:hidden; } .sidefoot { position:static; flex-shrink:0; margin-top:12px; } </style>
 </head>
 
 <body>
